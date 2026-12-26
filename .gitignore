@@ -1,0 +1,14 @@
+﻿# Local MCP memory data
+memory.jsonl
+.dsh-mcp-memory.jsonl
+*.memory.jsonl
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Debug logs
+npm-debug.log*
